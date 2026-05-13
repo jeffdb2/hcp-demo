@@ -7,7 +7,7 @@ variable "region" {
 variable "environment" {
   description = "Environment name for resource naming and tagging"
   type        = string
-  default     = "production"
+  default     = "Development"
 }
 
 variable "vpc_cidr" {
